@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>shopping card</h1>
+    <!-- Search Bar -->
+    <input type="text" id="searchBar" placeholder="Search products..." />
+
+    <!-- Product List -->
+    <div id="productList"></div>
+
+    <!-- Cart -->
+    <h2>Cart</h2>
+    <div id="cartItems">
+      <card class="product">
+        <img src="apple-laptop-1000x1000.jpg" alt="apple " />
+        <h2>APPLE Macbook Air</h2>
+        <p>
+          A versatile and highly-rated laptop for most users, offering a good
+          balance of performance, portability, and value.
+        </p>
+      </card>
+      <card class="product">
+        <img src="./images.jpg" alt="ASUS " />
+        <h2>Asus Zenbook 14 OLED</h2>
+        <p>
+          An excellent choice for students, offering a high-quality OLED display
+          in a portable package
+        </p>
+      </card>
+      <card class="product">
+        <img src="./ExpertBook P5 Compressed.png" alt="EXPERBOOK " />
+        <h2>Asus ExpertBook P5</h2>
+        <p>
+          Designed specifically for work, focusing on reliability and
+          productivity for professionals.
+        </p>
+      </card>
+      <card class="product">
+        <img src="./3-16.jpg" alt=" Microsoft Surface Laptop 13-inch" />
+        <h2>Microsoft Surface Laptop 13-inch</h2>
+        <p>
+          A flagship Windows 11 laptop that showcases the operating system and
+          provides an excellent all-around experience.
+        </p>
+      </card>
+      <card class="product">
+        <img src="./qSixb4PUnjszJKjh6zV9Nk.jpg" alt="Dell XPS 13 " />
+        <h2>Dell XPS 13</h2>
+        <p>
+          A premium Ultrabook, recognized for its high-end hardware and sleek
+          design.
+        </p>
+      </card>
+      <card class="product">
+        <img
+          src="lenovo_83mc0008us_14_slim_7i_multi_touch_1865195.jpg"
+          alt=" Lenovo IdeaPad Slim 7i Aura Edition "
+        />
+        <h2>Lenovo IdeaPad Slim 7i Aura Edition</h2>
+        <p>
+          A well-regarded option for work-from-home setups, offering a good
+          balance of features and performance.
+        </p>
+      </card>
+      <card class="product">
+        <img
+          src="4957A7D545F593EE58B316A9FC731F4478C1F690_w_400_hero.png"
+          alt="HP EliteBook Ultra G1i "
+        />
+        <h2>HP EliteBook Ultra G1i</h2>
+        <p>
+          A notable Windows laptop, representing a high-performance option in
+          the market.
+        </p>
+      </card>
+      <card class="product">
+        <img src="51jTnMh0S3L._AC_SX679_.jpg" alt="Acer Chromebook Plus 514 " />
+        <h2>Acer Chromebook Plus 514</h2>
+        <p>
+          A strong contender for the best Chromebook, ideal for users who prefer
+          ChromeOS.
+        </p>
+      </card>
+    </div>
+    <h3>Total: $<span id="totalPrice">0</span></h3>
+
+    <!-- Success Message -->
+    <p id="successMessage" class="hidden">Item added to cart!</p>
+    <script src="script.js"></script>
+  </body>
+</html>
